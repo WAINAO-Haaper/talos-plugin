@@ -6,6 +6,8 @@
 ![license](https://img.shields.io/badge/license-Personal%20Use%20Source%20Available-FAD861)
 
 > 把 Obsidian Vault 变成可观察、可治理、可执行的个人 AI 工作台。
+>
+> **新手开箱推荐**：如果你希望一行命令搭建完整外脑目录、本地 MCP、跨 AI 协议与预编译插件，请直接前往 **[Hanhan758/talosbrain](https://github.com/Hanhan758/talosbrain)**（支持 macOS / Windows / Linux）。
 
 TALOS 是一个桌面端 Obsidian 原生插件。它把散落在 Vault 里的任务、项目、知识、收件箱、健康记录和发布状态汇总为一个实时控制台，并把多智能体对话、审批治理和「屈原」实时语音放进同一套工作流。
 
